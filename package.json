@@ -18,7 +18,7 @@
 	"devDependencies": {
 		"@11ty/eleventy": "^3.1.6",
 		"@11ty/eleventy-fetch": "^5.1.0",
-		"@11ty/eleventy-img": "^3.1.6",
+		"@11ty/eleventy-img": "^7.1.1",
 		"@11ty/eleventy-navigation": "^1.0.4",
 		"@11ty/eleventy-plugin-bundle": "^3.0.7",
 		"@11ty/eleventy-plugin-rss": "^2.0.4",
@@ -53,7 +53,6 @@
 		]
 	},
 	"dependencies": {
-		"@11ty/eleventy-upgrade-help": "^3.0.1",
 		"three": "^0.183.2"
 	}
 }
