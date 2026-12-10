@@ -59,7 +59,7 @@ An equivalent information-rich experience for an assistive technology user depen
 </nav>
 
 <!-- The region containing the dominant content of the page -->
-<main>
+<main id="skip-link-target">
   <h1>Machines</h1> <!-- A top level heading -->
 
   <p>
