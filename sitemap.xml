@@ -442,16 +442,6 @@
 	</url>
 	
 	<url>
-		<loc>https://david-way.github.io/tags/woodwork/</loc>
-		<lastmod>2026-12-10</lastmod>
-	</url>
-	
-	<url>
-		<loc>https://david-way.github.io/tags/gardening/</loc>
-		<lastmod>2026-12-10</lastmod>
-	</url>
-	
-	<url>
 		<loc>https://david-way.github.io/tags/rjsf/</loc>
 		<lastmod>2026-12-10</lastmod>
 	</url>
@@ -463,6 +453,16 @@
 	
 	<url>
 		<loc>https://david-way.github.io/tags/json/</loc>
+		<lastmod>2026-12-10</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://david-way.github.io/tags/woodwork/</loc>
+		<lastmod>2026-12-10</lastmod>
+	</url>
+	
+	<url>
+		<loc>https://david-way.github.io/tags/gardening/</loc>
 		<lastmod>2026-12-10</lastmod>
 	</url>
 	
