@@ -14,3 +14,4 @@ I am a designer, developer and maker from <del>Ireland</del> <del>Europe</del> E
 - [GitHub](https://github.com/David-Way)
 - [LinkedIn](https://www.linkedin.com/in/david-way-ireland/)
 - [CodePen](https://codepen.io/David-Way)
+- [Blog RSS Feed](https://www.davidway.ie/feed/feed.xml)
