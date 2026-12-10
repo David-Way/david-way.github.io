@@ -67,7 +67,7 @@ Site manifesto:
 <h1 style="view-transition-name: post-title-blog-semantic-automation-is-better-automation">Semantic automation is better automation</h1>
 
 <ul class="c-post-meta-data">
-	<li class="c-post-meta-data__item--time"><time style="view-transition-name: post-date-undefined" datetime="2026-10-18">18 October 2026</time></li>
+	<li class="c-post-meta-data__item--time"><time datetime="2026-10-18">18 October 2026</time></li>
 	<li class="c-post-meta-data__item"><a href="/tags/ux/" class="c-post-tag">ux</a>, </li>
 	<li class="c-post-meta-data__item"><a href="/tags/testing/" class="c-post-tag">testing</a>, </li>
 	<li class="c-post-meta-data__item"><a href="/tags/automation/" class="c-post-tag">automation</a>, </li>
@@ -88,7 +88,7 @@ Site manifesto:
 <p>But first, some key concepts before we look at those tools.</p>
 <p>Semantic means meaning. What does ‘meaning’ mean in the context of web development, exactly? Let’s look at a typical web page and the DOM that underlies it.</p>
 <p>This is the main dashboard page of the connectivity platform, Tailscale. Squint your eyes and have a glance about it. What visual constructs can you identify on this page?</p>
-<p><picture><source type="image/avif" srcset="/img/52VCNKNGwl-3840.avif 3840w"><source type="image/webp" srcset="/img/52VCNKNGwl-3840.webp 3840w"><img alt="Tailscale admin console dashboard showing a list of machines" loading="lazy" decoding="async" src="/img/52VCNKNGwl-3840.png" width="3840" height="2600"></picture></p>
+<p><picture><source type="image/avif" srcset="/img/52VCNKNGwl-3840.avif"><source type="image/webp" srcset="/img/52VCNKNGwl-3840.webp"><img src="/img/52VCNKNGwl-3840.png" alt="Tailscale admin console dashboard showing a list of machines" loading="lazy" decoding="async" width="3840" height="2600"></picture></p>
 <p>Web conventions and constructs like lists, cards, buttons, and links identify themselves as we study a page. They all have distinct, ingrained affordances that visually convey their purpose. In good design, these affordances are hard to miss but also, ideally, so obvious they’re almost invisible.</p>
 <ul>
 <li><strong>Headings</strong>, signifying the next section of a page, distinguish themselves from other body and secondary copy by being large, bold text with spacing that relates them more to the content they title than the preceding content of other sections.</li>
@@ -220,9 +220,9 @@ Site manifesto:
 <p>The <a href="https://developer.mozilla.org/en-US/docs/Glossary/Accessibility_tree">Accessibility Tree panel</a> is in your browser’s development tools.</p>
 <p>The content displayed here is derived from the DOM content and the accessibility API. It’s nested in a similar way to the DOM tree. Its usefulness comes from the way it filters out all information that does not relate to the page’s semantics.</p>
 <p>Take a look at this second example page.</p>
-<p><picture><source type="image/avif" srcset="/img/mEimc0j8Ju-1440.avif 1440w"><source type="image/webp" srcset="/img/mEimc0j8Ju-1440.webp 1440w"><img alt="Example dashboard page with a header section and a side navigation, showing different page regions for Perfomance, active projects, team activity an an activity timeline" loading="lazy" decoding="async" src="/img/mEimc0j8Ju-1440.jpeg" width="1440" height="1150"></picture></p>
+<p><picture><source type="image/avif" srcset="/img/mEimc0j8Ju-1440.avif"><source type="image/webp" srcset="/img/mEimc0j8Ju-1440.webp"><img src="/img/mEimc0j8Ju-1440.jpeg" alt="Example dashboard page with a header section and a side navigation, showing different page regions for Perfomance, active projects, team activity an an activity timeline" loading="lazy" decoding="async" width="1440" height="1150"></picture></p>
 <p>Here’s an example of the accessibility tree for the above dashboard.</p>
-<p><picture><source type="image/avif" srcset="/img/vj03_MAkyP-605.avif 605w"><source type="image/webp" srcset="/img/vj03_MAkyP-605.webp 605w"><img alt="Example accessibilty tree showing the same header section and a side navigation, and the different page regions for Perfomance, active projects, team activity an an activity timeline" loading="lazy" decoding="async" src="/img/vj03_MAkyP-605.jpeg" width="605" height="615"></picture></p>
+<p><picture><source type="image/avif" srcset="/img/vj03_MAkyP-605.avif"><source type="image/webp" srcset="/img/vj03_MAkyP-605.webp"><img src="/img/vj03_MAkyP-605.jpeg" alt="Example accessibilty tree showing the same header section and a side navigation, and the different page regions for Perfomance, active projects, team activity an an activity timeline" loading="lazy" decoding="async" width="605" height="615"></picture></p>
 <p>What are you seeing here? Can you see how the underlying DOM and the accessibility tree derived from it relate to the visual elements rendered on the page? I hope you find it less overwhelming than staring into the void of the equivalent DOM tree for the same page.</p>
 <p>Each node and leaf in the tree relates to elements and their attributes in the DOM tree from the perspective of what matters for content, role, and state to an Assistive Technology (AT) device, for example, a screen reader.</p>
 <p>Look at the page structure, and you’ll see how it maps to visible regions. A banner at the top contains the page heading, action buttons, and a hidden skip navigation link. The main region contains even more named generic regions with their own contents.</p>
