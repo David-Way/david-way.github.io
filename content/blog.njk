@@ -5,7 +5,8 @@ eleventyNavigation:
   order: 2
 ---
 <h1>{{ metadata.title }}</h1>
-<p>A blog by {{ metadata.author.name }}</p>
+
+<p>Thoughts, lessons, and opinions on improving digital products and user experiences.</p>
 
 <h2>Posts</h2>
 {% set postslist = collections.posts | filterPublished %}

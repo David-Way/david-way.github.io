@@ -8,7 +8,7 @@ numberOfRecommendedPostsToShow: 3
 ---
 {% set postsCount = collections.posts | filterPublished | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
-<h2>Latest {{ latestPostsCount }} Post{% if latestPostsCount != 1 %}s{% endif %}</h2>
+<h2>Recent blog post{% if latestPostsCount != 1 %}s{% endif %}</h2>
 
 {% set postslist = collections.posts | filterPublished | head(-1 * numberOfLatestPostsToShow) %}
 {% set postslistCounter = postsCount %}
@@ -17,7 +17,7 @@ numberOfRecommendedPostsToShow: 3
 {% set morePosts = postsCount - numberOfLatestPostsToShow %}
 {% if morePosts > 0 %}
 {# <p>{{ morePosts }} other post{% if morePosts != 1 %}s{% endif %} can be found in <a href="/blog/">the archive</a>.</p> #}
-<p><a class="u-type:small" href="/blog/">View {% if morePosts != 1 %}all{% endif %} {{ morePosts }} other post{% if morePosts != 1 %}s{% endif %}</a></p>
+<p><a class="u-type:small" href="/blog/">View {% if morePosts != 1 %}{% endif %} {{ morePosts }} other post{% if morePosts != 1 %}s{% endif %}</a></p>
 {% endif %}
 
 <aside>
